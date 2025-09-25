@@ -226,8 +226,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For support and questions:
 - Create an issue on GitHub
-- Contact: [your-email@example.com]
-- Documentation: [Link to detailed docs]
+- Contact: hardikjangir6669@gmail.com
+
 
 ---
 
